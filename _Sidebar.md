@@ -1,3 +1,3 @@
 # For Japanese
 
-- [Home](Home-for-Japanese)
+- [Home](Home_ja)
