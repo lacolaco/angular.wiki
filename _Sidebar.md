@@ -1,1 +1,3 @@
-- [[Home-for-Japanese]]
+# For Japanese
+
+- [Home](Home-for-Japanese)
